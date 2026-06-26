@@ -1,4 +1,4 @@
-# R-scripts-for-qPCR
+# R-scripts-for-qPCR (PCR Machine of Biorad CFX384 or CFX96)
 An R pipeline for qPCR data analysis, including ΔCt calculation, relative quantification, Excel reports, and heatmap visualization.
 # qPCR Analysis Pipeline in R
 
@@ -8,7 +8,7 @@ An R-based workflow for automated quantitative PCR (qPCR) data analysis, includi
 
 ## Features
 
-* Import qPCR data directly from an Excel workbook
+* Import qPCR data directly from an Excel workbook from PCR Machine of Biorad CFX384 or CFX96
 * Calculate average Cq values from technical replicates
 * Normalize gene expression using a reference gene (default: **18S**)
 * Calculate ΔCt values
